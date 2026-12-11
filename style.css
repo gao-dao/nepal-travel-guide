@@ -1,0 +1,88 @@
+*{box-sizing:border-box} :root{--paper:#F5F2EB;--ink:#30332E;--green:#697A65;--brick:#A66B4C;--line:#d5d6ca;--serif:"Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif}html{scroll-padding-top:2rem}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/2.05 -apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;overflow-wrap:anywhere}a{color:inherit;text-underline-offset:.3em}a:hover{color:var(--brick)}a:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--brick);outline-offset:5px}.skip{position:absolute;left:1rem;top:-8rem;background:#fff;padding:.5rem 1rem;z-index:10}.skip:focus{top:1rem}h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.6}h1{font-size:clamp(2.4rem,6vw,5.25rem);letter-spacing:.12em}h2{font-size:clamp(1.7rem,3.4vw,2.8rem)}h3{font-size:clamp(1.3rem,2.2vw,1.75rem)}h4{font-size:1.1rem;margin:2.5rem 0 1rem}.cover,.chapter,.appendix,.contents{width:min(1160px,calc(100% - 96px));margin-inline:auto}.masthead{display:flex;justify-content:space-between;gap:1rem;padding:1.7rem 0;font-size:.8rem;letter-spacing:.12em}.masthead a{white-space:nowrap}.cover-title{padding:3.5rem 4% 6rem}.eyebrow{font-size:.8rem;letter-spacing:.16em;color:var(--green);margin-bottom:1rem}.subtitle{font-family:var(--serif);font-size:clamp(1rem,1.6vw,1.3rem);margin-top:1.5rem}.photo{margin:3rem 0 4rem;background:#fff;padding:12px}.photo-space{aspect-ratio:3/2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.75rem;background:#e4e6dc;border:1px solid #cbd0c3;text-align:center;padding:2rem;color:#4b5847}.photo-space span{font-size:.8rem;letter-spacing:.16em}.photo-space p{font-family:var(--serif);font-size:1.25rem}.photo.wide .photo-space{aspect-ratio:2.25/1}.cover>.photo{margin:0}.cover>.photo .photo-space{aspect-ratio:2.5/1;background:#dce2d8}.photo figcaption{font-size:.8rem;color:#5b6256;padding:.5rem .4rem 0}.prose{width:min(100%,680px);margin-inline:auto}.prose p{margin-bottom:1.6rem}.introduction{padding:1rem 0 6rem}.introduction h2{margin-bottom:2.5rem}.edition{border-left:2px solid var(--green);padding-left:1.2rem;font-size:.875rem;color:#555f50;margin-top:3rem}.contents{border-block:1px solid var(--line);padding:3.5rem 5%;margin-bottom:8rem}.contents ol{list-style:none;padding:0;margin:2rem 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:3rem}.contents li{border-bottom:1px solid var(--line)}.contents a{display:flex;align-items:baseline;gap:1rem;padding:1.2rem 0;text-decoration:none}.contents a span{flex:0 0 3rem;font-size:.8rem;color:var(--green)}.chapter{padding-bottom:6rem;margin-bottom:5rem;border-bottom:1px solid var(--line)}.chapter-head{padding:0 5%;margin-bottom:2.5rem}.chapter-head h2 span{display:block;font:1rem/1.8 var(--serif);color:var(--green);margin-bottom:.8rem}.essay-section{margin:4.5rem 0}.essay-section h3{margin-bottom:2rem;padding-bottom:1rem;border-bottom:1px solid var(--line)}.back{display:block;width:fit-content;margin:3rem auto 0;font-size:.875rem}.appendix{padding:1rem 0 5rem}.appendix h3{margin:3.5rem 0 1.5rem}.notice{font-size:.9rem;max-width:680px;margin-top:2rem;padding-left:1.2rem;border-left:2px solid var(--brick)}.table-wrap{max-width:100%;overflow-x:auto;margin:1.5rem 0 2rem}table{border-collapse:collapse;width:100%;font-size:.875rem;line-height:1.8;text-align:left}th,td{padding:1rem .8rem;border-bottom:1px solid var(--line);vertical-align:top}th{background:#e8e9df;font-weight:500}td:first-child{min-width:8rem}ul{padding-left:1.4rem;margin-bottom:2rem}li{margin:.5rem 0}footer{border-top:1px solid var(--line);text-align:center;padding:3rem 1.5rem;font-size:.8rem;color:#555f50}footer a{display:inline-block;margin-top:1rem}@media(min-width:1100px){.prose>.photo{width:calc(100% + 120px);margin-left:-60px}}@media(max-width:700px){.cover,.chapter,.appendix,.contents{width:calc(100% - 40px)}.masthead{font-size:.7rem;letter-spacing:.06em}.cover-title{padding:2.5rem 0 4rem}h1{letter-spacing:.04em}.cover>.photo .photo-space,.photo.wide .photo-space{aspect-ratio:3/2}.photo{padding:8px;margin:2rem 0 3rem}.photo-space{padding:1rem}.photo-space p{font-size:1.05rem}.introduction{width:calc(100% - 48px);padding-bottom:4rem}.contents{padding:2.5rem 0;margin-bottom:5rem}.contents ol{grid-template-columns:1fr}.chapter-head{padding:0}.chapter{padding-bottom:3rem;margin-bottom:4rem}.essay-section{margin:3rem 0}.prose p{margin-bottom:1.5rem}th,td{padding:.75rem .5rem}.appendix .prose{font-size:.95rem}}@media print{body{background:#fff}.skip,.back,.masthead a{display:none}.chapter,.appendix{break-before:page}.cover,.chapter,.appendix,.contents{width:100%}.photo{break-inside:avoid}.table-wrap{overflow:visible}h2,h3{break-after:avoid}}
+
+/* 第1回デザイン修正：文章と写真の内容を保持して表示密度を調整 */
+.cover-title{padding:1.75rem 4% 3rem}
+.masthead{padding:1.1rem 0}
+.cover>.photo .photo-space{width:100%;aspect-ratio:3.2/1;max-height:42vh;min-height:150px}
+.photo{margin:2rem 0 2.5rem}
+.chapter{padding-bottom:3.5rem;margin-bottom:3.5rem}
+.chapter-head{margin-bottom:1.75rem}
+.contents{margin-bottom:5rem}
+.essay-section{margin:3.25rem 0}
+.back{margin-top:2rem}
+.chapter-head h2 .title-unit,.chapter-head h2 .title-description{display:inline;font:inherit;color:inherit;margin:0}
+.chapter-head h2 .title-unit{display:inline-block;white-space:nowrap}
+.heading-topic,.heading-detail{overflow-wrap:normal;word-break:normal}
+h2,h3{text-wrap:balance;overflow-wrap:normal;word-break:normal}
+.prose,.table-wrap{min-width:0}
+.transport-table{min-width:660px;table-layout:auto}
+.transport-table th,.transport-table td{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.transport-wrap:after{content:"横にスクロールして全項目を確認できます";display:none;font-size:.8rem;color:#555f50;margin-top:.6rem}
+@media(max-width:700px){
+ .cover-title{padding:1.5rem 0 2.5rem}
+ .cover>.photo .photo-space{aspect-ratio:1.8/1;min-height:0;max-height:none}
+ .photo{margin:1.5rem 0 2rem}
+ .chapter{padding-bottom:2.5rem;margin-bottom:2.5rem}
+ .essay-section{margin:2.5rem 0}
+ .contents{margin-bottom:3.5rem}
+ .chapter-head h2 .title-description{display:block}
+ .transport-wrap:after{display:block}
+}
+@media(max-width:360px){
+ .masthead{gap:.6rem;font-size:.65rem;letter-spacing:.025em}
+ .chapter-head h2{font-size:1.5rem}
+ h1{font-size:2.1rem;letter-spacing:.02em}
+}
+@media print{.transport-table{min-width:0}.transport-table th,.transport-table td{white-space:normal}.transport-wrap:after{display:none}.cover>.photo .photo-space{max-height:none}}
+
+
+/* 写真追加用：imgは縦横比を維持。候補写真と個人写真で共通利用する。 */
+.photo img{display:block;width:100%;max-width:100%;height:auto}
+.photo.photo--large{width:100%;margin-inline:auto}
+.photo.photo--medium,.prose>.photo.photo--medium{width:min(100%,680px);margin-inline:auto}
+.photo.photo--portrait,.prose>.photo.photo--portrait{width:min(100%,420px);margin-inline:auto}
+/* 横長写真にも使える、少し小さな表示幅。縦横比は変えない。 */
+.photo.photo--portrait-width,.prose>.photo.photo--portrait-width{width:min(100%,520px);margin-inline:auto}
+.photo-pair,.photo-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin:2rem 0 2.5rem;align-items:start}
+.photo-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+.photo-pair>.photo,.photo-gallery>.photo{width:100%;min-width:0;margin:0}
+.photo-credit-link{display:inline-block;margin-left:.5rem;font-size:.75rem}
+.photo-credits{width:min(1160px,calc(100% - 96px));margin-inline:auto;padding:2rem 0 4rem;border-top:1px solid var(--line)}
+.photo-credits h2{margin-bottom:1.5rem;font-size:1.7rem}
+.photo-credits ol{padding-left:1.4rem;font-size:.85rem;line-height:1.9}
+.photo-credits li{margin:1.5rem 0;overflow-wrap:anywhere}
+@media(max-width:900px){.photo-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ .photo-pair,.photo-gallery{grid-template-columns:minmax(0,1fr);gap:1.5rem;margin:1.5rem 0 2rem}
+ .photo-credits{width:calc(100% - 40px);padding-bottom:3rem}
+}
+@media print{.photo-pair,.photo-gallery{display:block}.photo-pair>.photo,.photo-gallery>.photo{margin-bottom:1rem}.photo-credits{width:100%}}
+
+
+/* 表紙の実写真：PC・スマートフォンとも全景を維持し、山頂と湖を切り取らない。 */
+.cover>.cover-photo>img{display:block;width:100%;max-width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
+
+
+/* 第2段階Mock：2都市の写真を本文の流れに沿って比較する。画像の比率は保持。 */
+.prose>.photo-pair--cities{width:min(100%,920px);margin:2rem auto 2.5rem}
+@media(min-width:1100px){.prose>.photo-pair--cities{width:calc(100% + 240px);margin-left:-120px}}
+@media(max-width:700px){.prose>.photo-pair--cities{width:100%;margin:1.5rem auto 2rem}}
+
+
+/* 個人写真の誌面構成：すべて全景表示。大判・縦長・組写真で緩急を付ける。 */
+.photo-author{display:inline-block;margin-left:.6rem;color:var(--green);font-size:.75rem}
+.prose>.photo-pair--courtyard,.prose>.photo-pair--journey{width:100%;margin-inline:auto}
+.photo-pair--courtyard{max-width:680px}
+.photo-pair--street{grid-template-columns:1.25fr .75fr;align-items:center}
+.photo-pair--journey{grid-template-columns:.8fr 1.2fr;align-items:center}
+.prose>.photo-gallery--journey{width:100%;margin-inline:auto}
+@media(min-width:1100px){.prose>.photo-gallery--journey{width:calc(100% + 240px);margin-left:-120px}}
+@media(max-width:700px){.photo-pair--street,.photo-pair--journey{grid-template-columns:minmax(0,1fr)}.photo-pair--street>.photo.photo--portrait,.photo-pair--journey>.photo.photo--portrait{max-width:420px;margin-inline:auto}}
+
+/* オフライン用案内地図：スクロールは地図枠内に限定 */
+.guide-map{max-width:100%;min-width:0;margin:2rem 0 3rem}.guide-map-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;border:1px solid var(--line);background:var(--paper)}.guide-map-scroll a{display:block;width:100%;min-width:960px}.guide-map-scroll img{display:block;width:100%;height:auto;max-width:none}.guide-map figcaption{margin-top:.8rem;font-size:.85rem;line-height:1.8;color:var(--ink)}
+
+/* 誌面整理：地図と章・節の大判写真を中央寄せで一回り縮小 */
+.guide-map{width:85%;margin-inline:auto}
+.chapter>.photo{width:min(85%,986px);margin-inline:auto}
+@media(max-width:700px){.guide-map,.chapter>.photo{width:100%;margin-inline:auto}}
